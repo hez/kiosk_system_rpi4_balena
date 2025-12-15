@@ -1,9 +1,9 @@
 defmodule KioskSystemRpi4.MixProject do
   use Mix.Project
 
-  @github_organization "nerves-web-kiosk"
+  @github_organization "hez"
   @app :kiosk_system_rpi4
-  @source_url "https://github.com/#{@github_organization}/#{@app}"
+  @source_url "https://github.com/#{@github_organization}/#{@app}_balena"
   @version Path.join(__DIR__, "VERSION")
            |> File.read!()
            |> String.trim()
@@ -42,7 +42,7 @@ defmodule KioskSystemRpi4.MixProject do
     [
       type: :system,
       artifact_sites: [
-        {:github_releases, "#{@github_organization}/#{@app}"}
+        {:github_releases, "#{@github_organization}/#{@app}_balena"}
       ],
       build_runner_opts: build_runner_opts(),
       platform: Nerves.System.BR,
